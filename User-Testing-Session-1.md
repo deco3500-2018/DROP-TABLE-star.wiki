@@ -32,14 +32,19 @@ To begin with, participants are asked pre-testing questions to determine whether
 1. [Main page version 1] This is the home page view of a user that is already logged in.
 
 a)Could you describe what you can see?
+
 b)Could you try to add a new topic?
+
 c)Could you try to enter one of those topics?
+
 d)[Main page version 2] Here is an alternate design for the front page. What do you think about the differences, and which would you prefer to use and why?
 
 2. [Topic view] You are taken to the following page.
 
 a)Once again, could you describe what you see?
+
 b)Could you try to add an article?
+
 c)Now could you try to add a comment?
 
 
