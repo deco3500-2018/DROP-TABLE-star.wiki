@@ -47,7 +47,6 @@ b)Could you try to add an article?
 
 c)Now could you try to add a comment?
 
-
 3. [Mobile View] Could you describe what you see?
 
 4. [Logo and Slogan Design] Thoughts on the logo?
