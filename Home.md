@@ -9,7 +9,7 @@ Our project name is: The Truth Table
 + Kwangjin (Elliot) Kim - XXXXXX@XXX.XX.XX
 
 
-# Promotional Materials
+# Conference poster & Promotional Material
 
 ## Poster
 ![poster](https://github.com/deco3500-2018/DROP-TABLE-star/blob/master/A2POSTER.png)
