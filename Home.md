@@ -30,8 +30,15 @@ Our project name is: The Truth Table
 
 # Summary
 what is the problem space and how did you address it?
+
 # Process
 how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+
 # Project Work Distribution
+- James: was responsible
+- Ivan: was responsible for
+- Qishi: was responsible for building the final webpage prototype with html, css and JavaScript.
+- Elliot: was responsible for UI and prototype design and creation of promotional materials.
+
 
 
