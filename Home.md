@@ -28,3 +28,10 @@ Our project name is: The Truth Table
 3. Open world.html with any web browser you like
 4. Now you can play around with the prototype
 
+# Summary
+what is the problem space and how did you address it?
+# Process
+how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+# Project Work Distribution
+
+
