@@ -18,6 +18,7 @@ Our project name is: The Truth Table
 ![flyer](https://github.com/deco3500-2018/DROP-TABLE-star/blob/master/Flyer%20Full%20shot.png)
 *Figure 2.0 - The Project Flyer*
 
+# Link to the Prototype & Instructions
 ## Links to the Prototypes
 ### Prototype 1: [Design Mockups](https://www.figma.com/file/HmQnz4BRjYV4gfAu3QoMIor1/The-Truth-Table?node-id=0%3A1)
 ### Prototype 2: [Final Web Prototype](https://github.com/deco3500-2018/DROP-TABLE-star)
