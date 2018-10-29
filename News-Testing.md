@@ -6,83 +6,67 @@ The test was conducted by gathering multiple subjects in an online chatroom. Fro
 
 ## Results 
 7 years after graduating from Hogwarts, Daniel Radcliffe got a real job at The New Yorker	
-Fake x6
-Real x0
-
-This article was an obvious fake as it supposed the reality of the Harry Potter movie franchise. Participants enjoyed imagining the reality of a Hogwarts connection to real life and even though it was an easy question, the participants enjoyed the discussion.
+* Fake x6
+* Real x0
 
 Trump says 'no one more competent in the world' than daughter Ivanka to replace Nikki Haley as UN ambassador	
-Real x4
-Fake x2
-
-The inclusion of Trump made the answer to this question questionable. Some participants were already aware of this issue and let me know while others where skeptical of either answer and indicated so to me. Some participants made the assumption that this was true due to associating Donald Trump with outrageous news. 
+* Real x4
+* Fake x2
 
 Bill Cosby Attacks Disrespectful Behavior, Skyrocketing Crime Rate Among Elderly Black Male Comedians	
-Fake x6
-Real x0
-
-All participants were aware of the allegations against Bill Cosby and discussed possible other 'Black Elderly Comedians' this could be involving. 
+* Fake x6
+* Real x0
 
 China legalises use of ‘re-education camps’ for ‘religious extremists’	
-Fake x4
-Real x2
-
-None of the participants were aware of this issue. All participants were skeptical of a comeback for 're-education camps' but expressed that if they did come back, the would expect the Chinese regime to be the users of them. Most participants expressed disbelief in the truth of this issue and wanted to know more about the issue after having the truth of the matter confirmed to them. 
+* Fake x4
+* Real x2
 
 Sexual Harassment May Have Lasting Health Effects On Women	
-Fake x5
-Real x1
-
-Most participants were aware of the satirical nature of the piece but one subject in particular expressed that this could be a possible piece of a news site legitimately downplaying the seriousness of sexual harassment.
+* Fake x5
+* Real x1
 
 Missing journalist is alive and is now being held captive in Saudi Arabia	
-Real x4
-Fake x2
+* Real x4
+* Fake x2
 
 Kanye West Announces His New Name Is Tim	
-Fake x6
-Real x0
-
-Participants expressed that Kanye West was a name that was also associated with weird news but said that the news story was too unrealistic but became more interested in the I said that it wasn't entirely false and that Kanye has changed his name to Ye instead. 
+* Fake x6
+* Real x0
 
 Australian government dismissed calls from major UN climate change report to abandon coal by middle of century. Deputy prime minister Michael McCormack said Australia would “absolutely” continue to use its coal reserves, insisting they could not be replaced by renewable energy.	
-Real x4
-Fake x2
+* Real x4
+* Fake x2
 
 Taylor Swift Breaks Political Silence To Throw Support Behind Restoring Shōgun To Throne Of Japan	
-Real x0
-Fake x6
+* Real x0
+* Fake x6
 
 Trump suggests the climate may actually be 'fabulous' after ominous UN report on looming disaster	
-Real x1 
-Fake x5
-
-Similar to the Donald Trump question above but was believed to be false due to the flowery language in the title seemed random despite its truth. Most were not curious for more due to the statement-like nature of the article.  
+* Real x1 
+* Fake x5
 
 123 Giant tortoises stolen from Galapagos	
-Real x2
-Fake x4
+* Real x2
+* Fake x4
 
 Most participants assumed it 
 
 Paedophile who campaigned for child sex to be LEGALISED sued by victims in UK first	
-Real x3
-Fake x3
-
-The was interesting discussion surrounding the truth of this article. Most didn't believe it could be true and wanted to know more while others were intrigued from the start and assumed it was true because it seemed so far-fetched. 
+* Real x3
+* Fake x3
 
 North and South Korea work on unified dictionary	
-Real x1 
-Fake x5
-
-Most participants were familiar diplomatic strides but were surprised to find the truth of this article. 
+* Real x1 
+* Fake x5
 
 Pope Francis compares abortion to hiring a hitman	
-Real x5
-Fake x1
+* Real x5
+* Fake x1
 
-The participants were relatively reticent on this issue as I believe most believe that the Pope would say this and didn't wish to discuss further, possibly to avoid offending anyone. 
+
 
 ## Evaluation
- 
+Some articles were obvious fakes though participants enjoyed imagining the reality of obviously false stories and even enjoyed the discussion of hypothetical related to these false realities. The inclusion of Trump made the answers to related questions questionable due to his unpredictable nature. This led to associating Donald Trump with outrageous news. Some participants were already aware of certain questions while others were not. All participants were skeptical of a comeback for 're-education camps' but expressed that if they did come back, the would expect the Chinese regime to be the users of them. Most participants expressed disbelief in the truth of this issue and wanted to know more about the issue after having the truth of the matter confirmed to them. Participants expressed that Kanye West was a name that was also associated with weird news but said that the news story was too unrealistic. However. participants were more interested in the topic when it was revealed that it wasn't entirely false and that Kanye has changed his name to Ye instead. This could be applied to other news stories to trigger a similar reaction. The participants were relatively reticent on issues that involved divisive opinions as to possibly avoid offending anyone else in the group. 
+
 ## Summary/Decisions 
+Real or Fake would be an effective module to include due to the ability to entertain users while still informing them of world news and current events in an effective way.
