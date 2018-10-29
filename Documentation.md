@@ -25,7 +25,7 @@ how did you tackle this problem? Use images and extended captions to explain the
 
 # Project Work Distribution
 - James: was responsible
-- Ivan: was responsible for
+- Ivan: was responsible for prototype user testing, the site's comments section, and several latter Figma page designs.
 - Qishi: was responsible for building the final webpage prototype with html, css and JavaScript.
 - Elliot: was responsible for UI and prototype design and creation of promotional materials.
 
