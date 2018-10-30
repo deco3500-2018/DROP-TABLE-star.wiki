@@ -1,4 +1,5 @@
 # Week 9 
+![](Week 9 Standup 2.jpg)
 ## James
 Since group formation, James focused primarily on project management, idea-refinement and user testing for news focus groups. He organised the group in a way to promote group-members to work in areas to their own strengths and made sure all members were on the same page in regards to goals, deadlines and work requirements. He also did basic idea testing to see how effective or appealing different ideas were to different audiences. 
 ## Elliot
