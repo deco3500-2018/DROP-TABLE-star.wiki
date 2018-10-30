@@ -1,5 +1,7 @@
 # Week 9 
-![](Week 9 Standup 2.jpg)
+![pic1](https://github.com/deco3500-2018/DROP-TABLE-star/blob/master/Standup%202.png)
+![pic](https://github.com/deco3500-2018/DROP-TABLE-star/blob/master/Standup%201.png)
+
 ## James
 Since group formation, James focused primarily on project management, idea-refinement and user testing for news focus groups. He organised the group in a way to promote group-members to work in areas to their own strengths and made sure all members were on the same page in regards to goals, deadlines and work requirements. He also did basic idea testing to see how effective or appealing different ideas were to different audiences. 
 ## Elliot
@@ -12,6 +14,9 @@ Since the team has decided the form of the project, Qishi has been working on th
 In the past few weeks, Ivan has gathered the mock-up pages created by Elliot to create a digital interface prototype (operated similarly to a paper prototype) that can be utilized for a user testing session. After planning the full user testing procedure complete with pre-testing questions, interaction phase, and post-testing questions, Ivan conducted a user test with five users, and recorded the results. The write-up of the test session can be found at https://github.com/deco3500-2018/DROP-TABLE-star/wiki/User-Testing-Session-1 . The next step is for the team to be notified of the findings and make decisions for future changes in the next iteration of prototyping. 
  
 # Week 11
+![pic2](https://github.com/deco3500-2018/DROP-TABLE-star/blob/master/Standup%203.png)
+![pic3](https://github.com/deco3500-2018/DROP-TABLE-star/blob/master/Standup%204.png)
+
 ## James
 Since the last meeting, James has conducted extensive user and news testing to establish the strengths and weakness of the model of solution being developed. Resulting from that, James has also developed the idea of a party game to run alongside the site called ‘Real or Fake’ that seeks the gamify some news and current affairs in order to present it in a way accessible by more people. The idea would be an offshoot of the website and James would be developing it from the point on in order to have to ready by the showcase. 
 ## Elliot
