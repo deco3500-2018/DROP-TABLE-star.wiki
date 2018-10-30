@@ -1,4 +1,4 @@
-Link to the prototype: https://www.figma.com/file/HmQnz4BRjYV4gfAu3QoMIor1/The-Truth-Table?node-id=0%3A1
+Link to the prototype: https://www.dropbox.com/s/jng2uc88j3hcxqz/DROP-TABLE-star.zip?dl=0
 
 Colour Scheme: 
 <img src="https://github.com/deco3500-2018/DROP-TABLE-star/blob/master/Design%20process/Week%208/ColourScheme.png" width=250>
