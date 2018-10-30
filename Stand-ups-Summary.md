@@ -1,6 +1,6 @@
 # Week 9 
 ## James
-Since forming the group, James focused primarily on project management, idea-refinement and user testing for news focus groups. He organised the group in a way to promote group-members to work in areas to their own strengths and made sure all members were on the same page in regards to goals, deadlines and work requirements. Idea-refinement works hand-in-hand with project management as in- brb
+Since group formation, James focused primarily on project management, idea-refinement and user testing for news focus groups. He organised the group in a way to promote group-members to work in areas to their own strengths and made sure all members were on the same page in regards to goals, deadlines and work requirements. He also did basic idea testing to see how effective or appealing different ideas were to different audiences. 
 ## Elliot
 In the past few weeks, Elliot focused on creating the basic mock-up for the prototype. Because we did not have any data but problem domain and initial ideas, Elliot created the first prototype based on his design decisions and inspirations from the other websites that have similar objective/functions. Elliot created versions of pages for Main page, Article + Comment page and teaser page. The used software is Figma and the prototype provided the overview of basic UI and central functions including articles and commenting. He also managed to create mobile versions of the mock-ups so users get an idea of what the product is like. 
 
@@ -10,6 +10,7 @@ Since the team has decided the form of the project, Qishi has been working on th
 ## Ivan
 # Week 11
 ## James
+Since the last meeting, James has conducted extensive user and news testing to establish the strengths and weakness of the model of solution being developed. Resulting from that, James has also developed the idea of a party game to run alongside the site called ‘Real or Fake’ that seeks the gamify some news and current affairs in order to present it in a way accessible by more people. The idea would be an offshoot of the website and James would be developing it from the point on in order to have to ready by the showcase. 
 ## Elliot
 In past few weeks, Elliot focused on adjusting the mock-up based on user feedback . Elliot iterated the first prototype based on user suggestions/opinions and his design decisions and inspirations from the other websites. Elliot iterated the Main page, Article + Comment page and created new pages including my table and sign up page. The major changes/differences include the composition of menu bar, addition of spreading feature for the articles and comments and having sign-up and my table pages to view. The used software is Figma and the prototype provided the overview of basic UI and central functions including topic page, my table and commenting. 
 ## Qishi
