@@ -12,7 +12,7 @@
 - [Process](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#process)
 - [Project Work Distribution](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#project-work-distribution)
 
-# User Testings 
+# User Testing
 - [User Testing Session 1](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/User-Testing-Session-1)
 - [User Testing Session 2](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/User-Testing-Session-2)
 - [News Testing](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/News-Testing)
