@@ -52,7 +52,7 @@ The process of user testing was conducted by user data gathering and interview q
 - James was responsible for designing Real or Fake and project management in designing the news aggregation portion of the website.
 - Ivan was responsible for prototype user testing, the site's comments section, and several latter Figma page designs.
 - Qishi Zheng was responsible for determination of the technology stack of the project and development and maintenance of the interactive prototype using HTML, CSS and JavaScript  on GitHub.
-Elliot was responsible for UI and prototype design and creation of promotional materials.
+- Elliot was responsible for UI and prototype design and creation of promotional materials.
 
 
 
