@@ -42,16 +42,17 @@ Team Drop Table\* was determined to conceptualize such a solution, and developed
 Note: Full product scope. For prototyping purposes, not all listed features were implemented or functional.
 
 # Process
-how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+The project went through several prototyping phases with the same design iteration process. As with each cycle, team gained more user feedback and ideas toward the final prototype. To start, we established design ideas and concepts by looking at the requirements and identifying the associated domain and user needs that would need to be fulfilled. The concept of Fake News and misinformation was established as being a domain where users primarily wanted to discern fact from fiction but ideally we would want a way of combating the fatigue that comes to be associated with an overload of fake news. This means we would want to able to make it enjoyable or at the very least not boring so the solution would be more accessible to more users. We did this by taking inspiration from existing solutions and then expanding upon them to more accurately fit the solution into our problem space. The main inspirations for our designs were Newsvoice and Would You Rather (WYR) due to Newsvoice’s news aggregation and community style and WYR’s ability to be entertaining especially when we applied its style in the context of our Real or Fake module. 
+
+In the process of prototyping, we primarily used Figma and Web design tools. We created a low fidelity prototype using Figma and after appropriate user testing using the Figma prototype, created a high fidelity prototype using HTML, CSS and JavaScript for further implementation and development.We iterated on each prototype based on user feedback gained through user testing and interviews in conjunction with academic research conducted through literary review and observation. 
+
+The process of user testing was conducted by user data gathering and interview questions. We conducted prototype interaction observation sessions to set task performance benchmarks and to collect results and suggestions on usability and design from users. From this, we evaluated and analysed the collected user data and feedback in order to identify trends and what needed to be improved or changed based on user feedback.ons based on user feedback
 
 # Project Work Distribution
-- James: was responsible
-- Ivan: was responsible for prototype user testing, the site's comments section, and several latter Figma page designs.
-- Qishi Zheng: 
-   - determination of the technology stack of the project
-   - development of the interactive prototype using HTML, CSS and JavaScript
-   - maintenance of the code on GitHub
-- Elliot: was responsible for UI and prototype design and creation of promotional materials.
+- James was responsible for designing Real or Fake and project management in designing the news aggregation portion of the website.
+- Ivan was responsible for prototype user testing, the site's comments section, and several latter Figma page designs.
+- Qishi Zheng was responsible for determination of the technology stack of the project and development and maintenance of the interactive prototype using HTML, CSS and JavaScript  on GitHub.
+Elliot was responsible for UI and prototype design and creation of promotional materials.
 
 
 
