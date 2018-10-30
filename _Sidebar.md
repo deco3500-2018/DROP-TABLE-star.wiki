@@ -20,3 +20,6 @@
 # Prototypes
 - [Prototype Ver.1](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Prototype-Ver.1)
 - [Prototype Ver.2](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Prototype-ver.2)
+
+# [Stand-ups Summary](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Stand-ups-Summary)
+
