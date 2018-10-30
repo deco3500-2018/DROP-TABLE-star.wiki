@@ -10,7 +10,7 @@
    - [Instructions for how to deploy and use the prototype](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#instructions-for-how-to-deploy-and-use-the-prototype)
 - [Summary](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#summary)
 - [Process](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#process)
-- [Project Work Distribution](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#project-work-distributiony)
+- [Project Work Distribution](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#project-work-distribution)
 
 # User Testings 
 - [User Testing Session 1](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/User-Testing-Session-1)
