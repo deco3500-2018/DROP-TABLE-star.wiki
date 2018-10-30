@@ -1,5 +1,5 @@
 # [Proposal](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Proposal)
-# Documentation
+# [Documentation](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation)
 - [Conference Poster & Promotional Material](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#conference-poster--promotional-material)
    - [Poster](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#poster)
    - [Flyer](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Documentation#flyers)
@@ -16,3 +16,7 @@
 - [User Testing Session 1](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/User-Testing-Session-1)
 - [User Testing Session 2](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/User-Testing-Session-2)
 - [News Testing](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/News-Testing)
+
+# Prototypes
+- [Prototype Ver.1](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Prototype-Ver.1)
+- [Prototype Ver.2](https://github.com/deco3500-2018/DROP-TABLE-star/wiki/Prototype-ver.2)
